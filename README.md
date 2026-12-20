@@ -31,7 +31,7 @@ hold the toad please!
 
 <details>
 
-<summary>java: 26.3</summary>
+<summary>java: 26.4.1</summary>
 
 ip: `http.suicide.network`
 
@@ -41,7 +41,7 @@ proxy ip: `mexico-anxiety.gl.joinmc.link`
 
 <details>
 
-<summary>geyser/bedrock: 26.40 - 26.52</summary>
+<summary>geyser/bedrock: 26.40 - 26.71</summary>
 
 ip: `http.suicide.network`
 
